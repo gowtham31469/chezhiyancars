@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.20.xsd">
+
+    <!-- Company and User tables -->
+    <include file="db/migrations/001-create-company-table.sql"/>
+    <include file="db/migrations/002-create-user-table.sql"/>
+
+    <!-- Car related tables -->
+    <include file="db/migrations/003-create-car-table.sql"/>
+    <include file="db/migrations/004-create-car-image-gallery.sql"/>
+    <include file="db/migrations/005-car-feature.sql"/>
+
+    <!-- Test data -->
+    <include file="db/migrations/006-insert-test-user.sql"/>
+
+    <!-- Token blacklist -->
+    <include file="db/migrations/007-create-token-blacklist-table.sql"/>
+
+    <!-- Add is_archived field to company, user, and car tables -->
+    <include file="db/migrations/008-add-is-archived-to-tables.sql"/>
+
+    <!-- Brands and Models tables -->
+    <include file="db/migrations/009-create-brands-table.sql"/>
+    <include file="db/migrations/010-create-models-table.sql"/>
+
+</databaseChangeLog>
